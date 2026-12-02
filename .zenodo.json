@@ -1,0 +1,10 @@
+{
+  "title": "Pixelated biphoton entanglement certification: code and numerical records",
+  "upload_type": "software",
+  "version": "1.2.0",
+  "description": "<p>Code and numerical records for the article \"Spatial entanglement certification with pixelated biphoton detection: Effects of plane, pitch, and mode support\". The code models a double-Gaussian spatial biphoton in a truncated Hermite-Gauss basis, builds pixelated near-, far- and intermediate-field coincidence POVMs with outside-aperture outcomes, and computes identifiability, validated semidefinite lower bounds on the negativity, the dependence on the declared mode support, and lower bounds at 99% confidence for an equal budget of detected pairs. All probabilities are exact model predictions; no experimental data are used.</p>",
+  "creators": [{"name": "Hamam, Habib", "affiliation": "Université de Moncton"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["spatial entanglement", "biphotons", "pixelated detection", "negativity", "semidefinite programming"]
+}
