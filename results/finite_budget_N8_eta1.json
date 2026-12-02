@@ -1,0 +1,946 @@
+{
+ "N": 8,
+ "ratio": 4.0,
+ "aperture": 1.5,
+ "delta": 0.01,
+ "bound": "Hoeffding + union bound",
+ "split": "equal pairs per plane",
+ "rows": [
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 18,
+   "eps": 0.02861588566590977,
+   "record": "expected",
+   "dual_solver": -1.722200063105757e-06,
+   "status": "optimal",
+   "N_lower": -2.4040617758477037e-06,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 18,
+   "eps": 0.02861588566590977,
+   "record": "sample0",
+   "dual_solver": -7.18785986903848e-12,
+   "status": "optimal",
+   "N_lower": -1.7025958491742866e-10,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 18,
+   "eps": 0.02861588566590977,
+   "record": "sample1",
+   "dual_solver": -2.7807434608798453e-10,
+   "status": "optimal",
+   "N_lower": -6.713940992345885e-10,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 18,
+   "eps": 0.016521389292312557,
+   "record": "expected",
+   "dual_solver": 1.0717246853783687e-10,
+   "status": "optimal",
+   "N_lower": -6.122415624892061e-09,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 18,
+   "eps": 0.016521389292312557,
+   "record": "sample0",
+   "dual_solver": -2.206530861515934e-13,
+   "status": "optimal",
+   "N_lower": -2.160584734268304e-12,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 18,
+   "eps": 0.016521389292312557,
+   "record": "sample1",
+   "dual_solver": -1.8209892231045268e-12,
+   "status": "optimal",
+   "N_lower": -1.222901426808719e-10,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 18,
+   "eps": 0.0090491375967239,
+   "record": "expected",
+   "dual_solver": 0.0745285697450595,
+   "status": "optimal",
+   "N_lower": 0.07447870959252212,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 18,
+   "eps": 0.0090491375967239,
+   "record": "sample0",
+   "dual_solver": 0.07370382544333554,
+   "status": "optimal",
+   "N_lower": 0.07370282843264109,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 18,
+   "eps": 0.0090491375967239,
+   "record": "sample1",
+   "dual_solver": 0.07461369858394518,
+   "status": "optimal",
+   "N_lower": 0.07453051194514293,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 18,
+   "eps": 0.005224522027402507,
+   "record": "expected",
+   "dual_solver": 0.1803247624797839,
+   "status": "optimal",
+   "N_lower": 0.1803165083531244,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 18,
+   "eps": 0.005224522027402507,
+   "record": "sample0",
+   "dual_solver": 0.18030014469584454,
+   "status": "optimal",
+   "N_lower": 0.18029109634477614,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 18,
+   "eps": 0.005224522027402507,
+   "record": "sample1",
+   "dual_solver": 0.18898299377234107,
+   "status": "optimal",
+   "N_lower": 0.18895572389454607,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 18,
+   "eps": 0.002861588566590977,
+   "record": "expected",
+   "dual_solver": 0.2585437644035302,
+   "status": "optimal",
+   "N_lower": 0.2585433026146342,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 18,
+   "eps": 0.002861588566590977,
+   "record": "sample0",
+   "dual_solver": 0.260540779901703,
+   "status": "optimal",
+   "N_lower": 0.26053598439844805,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 18,
+   "eps": 0.002861588566590977,
+   "record": "sample1",
+   "dual_solver": 0.26182781024045365,
+   "status": "optimal",
+   "N_lower": 0.26179651733806075,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 3000000.0,
+   "outcomes": 18,
+   "eps": 0.0016521389292312558,
+   "record": "expected",
+   "dual_solver": 0.3034309316011887,
+   "status": "optimal",
+   "N_lower": 0.3034003100773184,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000000.0,
+   "outcomes": 18,
+   "eps": 0.00090491375967239,
+   "record": "expected",
+   "dual_solver": 0.3347203540790309,
+   "status": "optimal",
+   "N_lower": 0.3347135763034528,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000000.0,
+   "outcomes": 18,
+   "eps": 0.00028615885665909767,
+   "record": "expected",
+   "dual_solver": 0.3618525197790081,
+   "status": "optimal",
+   "N_lower": 0.36177127810568255,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 27,
+   "eps": 0.035904360945195155,
+   "record": "expected",
+   "dual_solver": -5.965192025698676e-13,
+   "status": "optimal",
+   "N_lower": -3.8163772317672465e-12,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 27,
+   "eps": 0.035904360945195155,
+   "record": "sample0",
+   "dual_solver": 3.540106350669227e-10,
+   "status": "optimal",
+   "N_lower": -1.200118602387875e-10,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 27,
+   "eps": 0.035904360945195155,
+   "record": "sample1",
+   "dual_solver": -1.6029391957689405e-06,
+   "status": "optimal",
+   "N_lower": -2.2508010046925155e-06,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 27,
+   "eps": 0.020729392456789907,
+   "record": "expected",
+   "dual_solver": 3.007030546394164e-07,
+   "status": "optimal",
+   "N_lower": -3.6409860873578854e-06,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 27,
+   "eps": 0.020729392456789907,
+   "record": "sample0",
+   "dual_solver": -6.263710206182063e-08,
+   "status": "optimal",
+   "N_lower": -5.954715365033421e-06,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 27,
+   "eps": 0.020729392456789907,
+   "record": "sample1",
+   "dual_solver": -2.2682411263821045e-11,
+   "status": "optimal",
+   "N_lower": -7.695479493902519e-10,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 27,
+   "eps": 0.011353955851961266,
+   "record": "expected",
+   "dual_solver": 0.041318155921285626,
+   "status": "optimal",
+   "N_lower": 0.04127154598970906,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 27,
+   "eps": 0.011353955851961266,
+   "record": "sample0",
+   "dual_solver": 0.03835718143323108,
+   "status": "optimal",
+   "N_lower": 0.038352336210618176,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 27,
+   "eps": 0.011353955851961266,
+   "record": "sample1",
+   "dual_solver": 0.040003804891738604,
+   "status": "optimal",
+   "N_lower": 0.03999523561976215,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 27,
+   "eps": 0.006555209467496964,
+   "record": "expected",
+   "dual_solver": 0.16118827480667086,
+   "status": "optimal",
+   "N_lower": 0.16117957118500126,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 27,
+   "eps": 0.006555209467496964,
+   "record": "sample0",
+   "dual_solver": 0.16589761600203357,
+   "status": "optimal",
+   "N_lower": 0.16585729914672864,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 27,
+   "eps": 0.006555209467496964,
+   "record": "sample1",
+   "dual_solver": 0.16421961787304085,
+   "status": "optimal",
+   "N_lower": 0.16420113903996114,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 27,
+   "eps": 0.0035904360945195153,
+   "record": "expected",
+   "dual_solver": 0.2570919382650523,
+   "status": "optimal",
+   "N_lower": 0.25706461056711216,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 27,
+   "eps": 0.0035904360945195153,
+   "record": "sample0",
+   "dual_solver": 0.2601141021535547,
+   "status": "optimal",
+   "N_lower": 0.26010788919210537,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 27,
+   "eps": 0.0035904360945195153,
+   "record": "sample1",
+   "dual_solver": 0.25699243057482146,
+   "status": "optimal",
+   "N_lower": 0.25698733017770703,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 3000000.0,
+   "outcomes": 27,
+   "eps": 0.002072939245678991,
+   "record": "expected",
+   "dual_solver": 0.32419779686885786,
+   "status": "optimal",
+   "N_lower": 0.32419378578831637,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000000.0,
+   "outcomes": 27,
+   "eps": 0.0011353955851961268,
+   "record": "expected",
+   "dual_solver": 0.37737086072538517,
+   "status": "optimal",
+   "N_lower": 0.3773019728088105,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000000.0,
+   "outcomes": 27,
+   "eps": 0.0003590436094519515,
+   "record": "expected",
+   "dual_solver": 0.42805204536930397,
+   "status": "optimal",
+   "N_lower": 0.4280463444550895,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 98,
+   "eps": 0.031437692099164354,
+   "record": "expected",
+   "dual_solver": 5.189916377322045e-09,
+   "status": "optimal",
+   "N_lower": -6.272171173125426e-08,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 98,
+   "eps": 0.031437692099164354,
+   "record": "sample0",
+   "dual_solver": -2.032108434440215e-06,
+   "status": "optimal",
+   "N_lower": -6.018980284499881e-06,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000.0,
+   "outcomes": 98,
+   "eps": 0.031437692099164354,
+   "record": "sample1",
+   "dual_solver": -4.3160528866162886e-11,
+   "status": "optimal",
+   "N_lower": -2.3601508315807294e-10,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 98,
+   "eps": 0.01815055999615311,
+   "record": "expected",
+   "dual_solver": 0.265611661007489,
+   "status": "optimal",
+   "N_lower": 0.2655754078866335,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 98,
+   "eps": 0.01815055999615311,
+   "record": "sample0",
+   "dual_solver": 0.23968804700383117,
+   "status": "optimal",
+   "N_lower": 0.2396751583707024,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 30000.0,
+   "outcomes": 98,
+   "eps": 0.01815055999615311,
+   "record": "sample1",
+   "dual_solver": 0.2522772131790578,
+   "status": "optimal",
+   "N_lower": 0.25223705601574054,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 98,
+   "eps": 0.009941471141243939,
+   "record": "expected",
+   "dual_solver": 0.699963114837931,
+   "status": "optimal",
+   "N_lower": 0.6999069885766809,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 98,
+   "eps": 0.009941471141243939,
+   "record": "sample0",
+   "dual_solver": 0.7132632719031746,
+   "status": "optimal",
+   "N_lower": 0.7132325147376402,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000.0,
+   "outcomes": 98,
+   "eps": 0.009941471141243939,
+   "record": "sample1",
+   "dual_solver": 0.6947760327074413,
+   "status": "optimal",
+   "N_lower": 0.6947236105679244,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 98,
+   "eps": 0.005739711039538084,
+   "record": "expected",
+   "dual_solver": 0.9458703187648325,
+   "status": "optimal",
+   "N_lower": 0.9457677151665367,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 98,
+   "eps": 0.005739711039538084,
+   "record": "sample0",
+   "dual_solver": 0.9646025317656357,
+   "status": "optimal",
+   "N_lower": 0.9645809348849146,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 300000.0,
+   "outcomes": 98,
+   "eps": 0.005739711039538084,
+   "record": "sample1",
+   "dual_solver": 0.9461806435932991,
+   "status": "optimal",
+   "N_lower": 0.9460879232650781,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 98,
+   "eps": 0.003143769209916435,
+   "record": "expected",
+   "dual_solver": 1.1197898138335627,
+   "status": "optimal",
+   "N_lower": 1.1197304906122447,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 98,
+   "eps": 0.003143769209916435,
+   "record": "sample0",
+   "dual_solver": 1.121721389262857,
+   "status": "optimal",
+   "N_lower": 1.1217126846177274,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 1000000.0,
+   "outcomes": 98,
+   "eps": 0.003143769209916435,
+   "record": "sample1",
+   "dual_solver": 1.1231557386984097,
+   "status": "optimal",
+   "N_lower": 1.1230902471252437,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 3000000.0,
+   "outcomes": 98,
+   "eps": 0.001815055999615311,
+   "record": "expected",
+   "dual_solver": 1.2269346774366228,
+   "status": "optimal",
+   "N_lower": 1.2268378418774772,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 10000000.0,
+   "outcomes": 98,
+   "eps": 0.0009941471141243939,
+   "record": "expected",
+   "dual_solver": 1.3052474761379242,
+   "status": "optimal",
+   "N_lower": 1.305182688030012,
+   "N_true": 1.4339251635254022
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 1.0,
+   "pairs": 100000000.0,
+   "outcomes": 98,
+   "eps": 0.0003143769209916435,
+   "record": "expected",
+   "dual_solver": 1.3789704258639204,
+   "status": "optimal",
+   "N_lower": 1.3789476766067619,
+   "N_true": 1.4339251635254022
+  }
+ ]
+}

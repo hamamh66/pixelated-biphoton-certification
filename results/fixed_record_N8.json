@@ -1,0 +1,42 @@
+{
+ "N_rec": 8,
+ "ratio": 4.0,
+ "aperture": 2.0,
+ "pitch": 0.5,
+ "pixels": 8,
+ "N_true_rec": 1.433925163525401,
+ "rows": [
+  {
+   "family": "near+far",
+   "N_space": 8,
+   "N_cert": 1.433893493713544,
+   "N_cert_valid": 1.4339246598144202,
+   "N_primal": 1.4338910903114908,
+   "gap": -2.4034020531527034e-06,
+   "eq_residual": 1.6995998792374012e-12,
+   "status": "optimal"
+  },
+  {
+   "family": "near+far",
+   "N_space": 10,
+   "N_cert": 1.4335838615392158,
+   "N_cert_valid": 1.433745019723113,
+   "N_primal": 1.4335832859075737,
+   "gap": -5.756316421301477e-07,
+   "eq_residual": 2.2195162374671895e-12,
+   "status": "optimal"
+  },
+  {
+   "family": "near+far",
+   "N_space": 12,
+   "N_cert": 1.4334559631963608,
+   "N_cert_valid": 1.4331641111999838,
+   "N_primal": 1.433454722237986,
+   "gap": -1.2409583747263753e-06,
+   "eq_residual": 4.559963517891674e-12,
+   "status": "optimal",
+   "status_dual": "optimal",
+   "note": "primal from the identical primal program solved in the previous run; dual solved separately at eps 1e-5, 20000 iterations, repaired to exact feasibility"
+  }
+ ]
+}

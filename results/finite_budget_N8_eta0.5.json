@@ -1,0 +1,426 @@
+{
+ "N": 8,
+ "ratio": 4.0,
+ "aperture": 1.5,
+ "delta": 0.01,
+ "bound": "Hoeffding + union bound",
+ "split": "equal pairs per plane",
+ "rows": [
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 10000.0,
+   "outcomes": 18,
+   "eps": 0.02861588566590977,
+   "record": "expected",
+   "dual_solver": 5.530701469633114e-09,
+   "status": "optimal",
+   "N_lower": -2.0149322836741465e-08,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 30000.0,
+   "outcomes": 18,
+   "eps": 0.016521389292312557,
+   "record": "expected",
+   "dual_solver": -1.1977690517597677e-06,
+   "status": "optimal",
+   "N_lower": -2.3491720418926304e-06,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 100000.0,
+   "outcomes": 18,
+   "eps": 0.0090491375967239,
+   "record": "expected",
+   "dual_solver": -7.101752091839019e-08,
+   "status": "optimal",
+   "N_lower": -1.0465025172239682e-07,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 300000.0,
+   "outcomes": 18,
+   "eps": 0.005224522027402507,
+   "record": "expected",
+   "dual_solver": 4.072133892663947e-06,
+   "status": "optimal",
+   "N_lower": -7.596586683505697e-07,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 1000000.0,
+   "outcomes": 18,
+   "eps": 0.002861588566590977,
+   "record": "expected",
+   "dual_solver": -1.0845547071888323e-11,
+   "status": "optimal",
+   "N_lower": -1.1827763305925754e-10,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 3000000.0,
+   "outcomes": 18,
+   "eps": 0.0016521389292312558,
+   "record": "expected",
+   "dual_solver": 1.0799888966249352e-10,
+   "status": "optimal",
+   "N_lower": -2.953258011725953e-10,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 10000000.0,
+   "outcomes": 18,
+   "eps": 0.00090491375967239,
+   "record": "expected",
+   "dual_solver": 2.318586003371077e-09,
+   "status": "optimal",
+   "N_lower": -3.872544155222688e-10,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_two",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 100000000.0,
+   "outcomes": 18,
+   "eps": 0.00028615885665909767,
+   "record": "expected",
+   "dual_solver": -3.3085147111444067e-09,
+   "status": "optimal",
+   "N_lower": -4.5339900011673195e-08,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 10000.0,
+   "outcomes": 27,
+   "eps": 0.035904360945195155,
+   "record": "expected",
+   "dual_solver": 1.5094625358567033e-08,
+   "status": "optimal",
+   "N_lower": -1.282665832662959e-08,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 30000.0,
+   "outcomes": 27,
+   "eps": 0.020729392456789907,
+   "record": "expected",
+   "dual_solver": -3.9244726046180857e-07,
+   "status": "optimal",
+   "N_lower": -6.818369896735376e-07,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 100000.0,
+   "outcomes": 27,
+   "eps": 0.011353955851961266,
+   "record": "expected",
+   "dual_solver": 1.5261014918528184e-07,
+   "status": "optimal",
+   "N_lower": -4.118088171074338e-08,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 300000.0,
+   "outcomes": 27,
+   "eps": 0.006555209467496964,
+   "record": "expected",
+   "dual_solver": 7.786724340139565e-13,
+   "status": "optimal",
+   "N_lower": -2.5296327652550402e-11,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 1000000.0,
+   "outcomes": 27,
+   "eps": 0.0035904360945195153,
+   "record": "expected",
+   "dual_solver": -1.3876362428695264e-12,
+   "status": "optimal",
+   "N_lower": -9.166674280642801e-12,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 3000000.0,
+   "outcomes": 27,
+   "eps": 0.002072939245678991,
+   "record": "expected",
+   "dual_solver": 3.161584420390614e-11,
+   "status": "optimal",
+   "N_lower": -1.3569419557440916e-10,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 10000000.0,
+   "outcomes": 27,
+   "eps": 0.0011353955851961268,
+   "record": "expected",
+   "dual_solver": -2.895458862625439e-10,
+   "status": "optimal",
+   "N_lower": -1.018842568933074e-09,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "coarse_three",
+   "pixels": 2,
+   "planes": [
+    "near",
+    "intermediate",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 100000000.0,
+   "outcomes": 27,
+   "eps": 0.0003590436094519515,
+   "record": "expected",
+   "dual_solver": 1.2922669629445477e-10,
+   "status": "optimal",
+   "N_lower": -3.095867092200463e-10,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 10000.0,
+   "outcomes": 98,
+   "eps": 0.031437692099164354,
+   "record": "expected",
+   "dual_solver": 7.78191489035608e-07,
+   "status": "optimal",
+   "N_lower": -4.92797943900406e-06,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 30000.0,
+   "outcomes": 98,
+   "eps": 0.01815055999615311,
+   "record": "expected",
+   "dual_solver": 4.813550277765921e-08,
+   "status": "optimal",
+   "N_lower": -4.257693044309315e-08,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 100000.0,
+   "outcomes": 98,
+   "eps": 0.009941471141243939,
+   "record": "expected",
+   "dual_solver": -1.2454859728128958e-10,
+   "status": "optimal",
+   "N_lower": -1.0500658510213468e-09,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 300000.0,
+   "outcomes": 98,
+   "eps": 0.005739711039538084,
+   "record": "expected",
+   "dual_solver": 0.07291706971553347,
+   "status": "optimal",
+   "N_lower": 0.07287865658497727,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 1000000.0,
+   "outcomes": 98,
+   "eps": 0.003143769209916435,
+   "record": "expected",
+   "dual_solver": 0.1954884502914911,
+   "status": "optimal",
+   "N_lower": 0.1954834973483197,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 3000000.0,
+   "outcomes": 98,
+   "eps": 0.001815055999615311,
+   "record": "expected",
+   "dual_solver": 0.27840225949397324,
+   "status": "optimal",
+   "N_lower": 0.27839112260305554,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 10000000.0,
+   "outcomes": 98,
+   "eps": 0.0009941471141243939,
+   "record": "expected",
+   "dual_solver": 0.3405781082044983,
+   "status": "optimal",
+   "N_lower": 0.3405741165901677,
+   "N_true": 0.7169625817627013
+  },
+  {
+   "config": "fine_two",
+   "pixels": 6,
+   "planes": [
+    "near",
+    "far"
+   ],
+   "eta": 0.5,
+   "pairs": 100000000.0,
+   "outcomes": 98,
+   "eps": 0.0003143769209916435,
+   "record": "expected",
+   "dual_solver": 0.4002319899729214,
+   "status": "optimal",
+   "N_lower": 0.40017245221780073,
+   "N_true": 0.7169625817627013
+  }
+ ]
+}
